@@ -1,0 +1,152 @@
+{
+  "identity": {
+    "name": "Siaro Kaw",
+    "aesthetic": "Siargao Tropical Modern",
+    "vibe": "Laid-back, Rustic, Surf-centric, Warm, Authentic",
+    "emotional_tone": "Welcoming, Relaxed, Appetizing"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Fraunces, serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;400;600;700&family=Manrope:wght@400;500;600;700&display=swap",
+    "usage": {
+      "h1": "font-serif font-bold text-4xl md:text-6xl tracking-tight text-primary-900",
+      "h2": "font-serif font-semibold text-3xl md:text-4xl tracking-tight text-primary-800",
+      "h3": "font-serif font-medium text-2xl text-primary-800",
+      "body": "font-sans text-base text-stone-700 leading-relaxed",
+      "caption": "font-sans text-sm text-stone-500 uppercase tracking-widest"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#0D9488",
+        "foreground": "#FFFFFF",
+        "50": "#F0FDFA",
+        "100": "#CCFBF1",
+        "500": "#14B8A6",
+        "600": "#0D9488",
+        "900": "#134E4A"
+      },
+      "secondary": {
+        "DEFAULT": "#F5F5DC",
+        "foreground": "#1C1917",
+        "sand": "#FFFBF0",
+        "wood": "#78350F"
+      },
+      "accent": {
+        "DEFAULT": "#F97316",
+        "foreground": "#FFFFFF",
+        "sunset": "#F97316",
+        "ocean": "#06B6D4"
+      },
+      "background": {
+        "light": "#FFFBF0",
+        "dark": "#022C22"
+      }
+    },
+    "theme_strategy": {
+      "customer_app": "light",
+      "kds": "dark",
+      "admin": "light"
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "wood": "url('https://images.unsplash.com/photo-1621295693702-ab9362801a1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxydXN0aWMlMjB3b29kJTIwdGV4dHVyZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwNTMyMjI4fDA&ixlib=rb-4.1.0&q=85')",
+      "palm_shadow": "url('https://images.unsplash.com/photo-1732287322746-48f378f418e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwxfHxwYWxtJTIwbGVhZiUyMHNoYWRvdyUyMHRleHR1cmUlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwNTMyMjIzfDA&ixlib=rb-4.1.0&q=85')",
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+    },
+    "border_radius": {
+      "default": "rounded-xl",
+      "card": "rounded-2xl",
+      "button": "rounded-full"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hard": "shadow-[4px_4px_0px_0px_rgba(120,53,15,1)]"
+    }
+  },
+  "layout_strategies": {
+    "customer_mobile": {
+      "type": "mobile-first",
+      "grid": "grid-cols-1",
+      "spacing": "generous (p-6 to p-8)",
+      "nav": "Bottom sticky bar with 'Bayong' (Cart) summary"
+    },
+    "kds_display": {
+      "type": "high-density-grid",
+      "grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4",
+      "card_style": "high-contrast dark mode cards",
+      "font_size": "large for readability from distance"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 font-serif text-lg shadow-lg hover:shadow-xl transition-all duration-300",
+      "secondary": "bg-secondary-sand text-secondary-foreground border-2 border-secondary-wood/20 hover:border-secondary-wood rounded-full px-6 py-4 font-sans font-medium",
+      "order_action": "bg-accent text-white font-bold text-xl uppercase tracking-widest rounded-none w-full py-6 fixed bottom-0 z-50"
+    },
+    "cards": {
+      "menu_item": "bg-white/80 backdrop-blur-sm border border-stone-100 rounded-2xl overflow-hidden shadow-soft hover:shadow-md transition-all group",
+      "kds_ticket": "bg-stone-900 border-l-4 border-l-primary p-4 rounded-lg text-stone-100"
+    }
+  },
+  "image_urls": {
+    "hero_backgrounds": [
+      "https://images.unsplash.com/photo-1622481227477-8db839366177?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxTaWFyZ2FvJTIwaXNsYW5kJTIwYmVhY2glMjBzY2VuZXJ5JTIwc3VyZnxlbnwwfHx8fDE3NzA1MzIyMzJ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1725357347354-12478ffe10ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxTaWFyZ2FvJTIwaXNsYW5kJTIwYmVhY2glMjBzY2VuZXJ5JTIwc3VyZnxlbnwwfHx8fDE3NzA1MzIyMzJ8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "food_placeholders": [
+      "https://images.unsplash.com/photo-1750271327963-281743a0cc30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMGlzbGFuZCUyMGZvb2QlMjBzbW9vdGhpZSUyMGJvd2wlMjBzZWFmb29kJTIwYnVyZ2VyfGVufDB8fHx8MTc3MDUzMjIxOXww&ixlib=rb-4.1.0&q=85"
+    ],
+    "textures": [
+      "https://images.unsplash.com/photo-1621295693702-ab9362801a1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxydXN0aWMlMjB3b29kJTIwdGV4dHVyZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwNTMyMjI4fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1732287322746-48f378f418e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwxfHxwYWxtJTIwbGVhZiUyMHNoYWRvdyUyMHRleHR1cmUlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwNTMyMjIzfDA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "localization": {
+    "order_button": "Mangaon ta!",
+    "cart": "Bayong",
+    "bill": "Bayad na",
+    "welcome": "Maajong Buntag",
+    "preparing": "Giluto pa",
+    "ready": "Andam na",
+    "served": "Nahatag na"
+  },
+  "instructions_to_main_agent": [
+    "Use 'Fraunces' font for all Headings to capture the rustic/island vibe.",
+    "Use 'Manrope' for all body text for high legibility.",
+    "Implement a 'Light Mode' for the Customer App using Sandy Beige (#FFFBF0) backgrounds and Teal (#0D9488) accents.",
+    "Implement a 'Dark Mode' for the Kitchen Display System (KDS) using Deep Jungle (#022C22) background to reduce glare.",
+    "Use the 'Mangaon ta!' (Let's eat!) text for the main Call-to-Action button.",
+    "Apply the 'palm_shadow' texture as a subtle overlay on the Landing Page hero section.",
+    "Use 'sonner' for all toast notifications.",
+    "Ensure all interactive elements have 'data-testid' attributes.",
+    "Do not use gradients for backgrounds; use solid colors or the provided textures.",
+    "For the KDS, use a high-density grid layout (Mode B from guidelines)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use 'sonner' for toasts"
+  ]
+}
