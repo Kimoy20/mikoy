@@ -16,7 +16,9 @@ from models import Base
 # access to the values within the .ini file in use.
 config = context.config
 
-config.set_main_option('sqlalchemy.url', os.environ['DATABASE_URL'])
+# Set database URL from environment, escaping % for configparser
+db_url = os.environ['DATABASE_URL'].replace('%', '%%')
+config.set_main_option('sqlalchemy.url', db_url)
 
 # Interpret the config file for Python logging.
 # This line sets up loggers basically.
